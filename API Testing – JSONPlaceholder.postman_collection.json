@@ -1,0 +1,66 @@
+{
+  "info": {
+    "_postman_id": "7929a1fc-dc5c-4b8f-a314-368ce6961917",
+    "name": "API Testing – JSONPlaceholder",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60867580",
+    "_collection_link": "https://go.postman.co/collection/60867580-7929a1fc-dc5c-4b8f-a314-368ce6961917?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "TC_API_001 - Get All Posts",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "TC_API_002 - Get Post By ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "TC_API_003 - Create New Post",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "TC_API_004 - Update Existing Post",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "TC_API_005 - Delete Post",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    }
+  ]
+}
